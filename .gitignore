@@ -1,0 +1,4 @@
+.env
+tmpclaude-*
+__pycache__/
+*.pyc
